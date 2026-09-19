@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arena FPS - Arrow Keys + Space</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="layout">
+    <section class="hud">
+      <h1>Arena FPS</h1>
+      <p>Arrow Left/Right: turn | Arrow Up/Down: move | Space: shoot</p>
+      <div class="stats">
+        <span>Player HP: <strong id="playerHp">100</strong></span>
+        <span>Enemy HP: <strong id="enemyHp">100</strong></span>
+        <span>Shots: <strong id="ammo">∞</strong></span>
+      </div>
+      <p id="message" class="message">Defeat the computer opponent.</p>
+      <button id="restartBtn" class="hidden">Restart Match</button>
+    </section>
+    <section class="game-wrap">
+      <canvas id="gameCanvas" width="960" height="540" aria-label="3D FPS arena"></canvas>
+    </section>
+  </main>
+  <script src="./game.js"></script>
+</body>
+</html>
